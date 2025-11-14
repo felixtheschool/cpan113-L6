@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPAN 113 Lab 6 - Promises and Async/Await</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .button-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        #output {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            min-height: 200px;
+        }
+        .loading {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+        }
+        .user-info {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .post {
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .post-title {
+            font-weight: bold;
+            color: #1976d2;
+            margin-bottom: 10px;
+        }
+        .comment {
+            background-color: #fff;
+            padding: 10px;
+            margin: 10px 0 10px 20px;
+            border-left: 3px solid #4CAF50;
+        }
+        .comment-author {
+            font-weight: bold;
+            color: #666;
+        }
+        .timing {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #4CAF50;
+            margin: 20px 0;
+        }
+        .error {
+            background-color: #ffebee;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #c62828;
+        }
+    </style>
+</head>
+<body>
+    <h1>CPAN 113 Lab 6: Promises and Async/Await</h1>
+    <h2 style="text-align: center; color: #666;">Sequential vs Parallel Data Fetching</h2>
+    
+    <div class="button-container">
+        <button id="sequentialBtn">Sequential Fetch</button>
+        <button id="parallelBtn">Parallel Fetch</button>
+    </div>
+    
+    <div id="output">
+        <p style="text-align: center; color: #999;">Click a button above to fetch data</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
